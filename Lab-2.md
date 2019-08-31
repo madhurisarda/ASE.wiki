@@ -6,5 +6,5 @@ API Keys
 Weather
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab2_WeatherForecast/Weather.png)
 WebPage
-![]()https://github.com/madhurisarda/ASE/blob/master/Lab2_WeatherForecast/WebPage.png
+![](https://github.com/madhurisarda/ASE/blob/master/Lab2_WeatherForecast/WebPage.png)
 I created a unique API Key for myself by creating an account in https://openweathermap.org and then sent the country code and city from the text box to the URL then collected the data and showed it on the webpage.
