@@ -17,3 +17,4 @@ The link to the document with the code snippet is https://github.com/madhurisard
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab3_NutritionChecker/checkFoodPage.PNG)
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab3_NutritionChecker/checkFoodPageWithValues.PNG)
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab3_NutritionChecker/nutritionixAPIKey.PNG)
+![](https://github.com/madhurisarda/ASE/blob/master/Lab3_NutritionChecker/localStorageValues.PNG)
