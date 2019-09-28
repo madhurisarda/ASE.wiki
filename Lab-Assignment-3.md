@@ -5,7 +5,7 @@ ID: 16291679
 Class ID: 21
 Lab ID: 6_2
 
-In agenda of this assignment is
+The agenda of this assignment is
 1) To create a login and register page and store the values in local storage of the browser and while login we must authenticate the user by getting the values from local storage.
 2) If the username and password are valid User will be taken to the next page of search food where we are calling 2 API's Nutritionix and ResponsiveVoice API.
 3) Using Nutritionix API we are sending a food item which the user enters in the text box and when we click on go we hit the API using unique AppID and API key and get the data and using Typescript we iterate over the data and get the values that we need like calories and serving weight in grams. 
