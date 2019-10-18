@@ -44,7 +44,7 @@ picture
 picture
 
 ### Step-4:
-Our login.components.ts is sending a request to nodejs server using url:http://localhost:8888/api/login for authentication and then it store received response into local storage and navigate to home page along with response data received.
+Our login.components.ts is sending a request to nodejs server using url:http://localhost:4200/api/login for authentication and then it store received response into local storage and navigate to home page along with response data received.
 
 picture
 
