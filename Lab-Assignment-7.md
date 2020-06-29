@@ -15,3 +15,4 @@ Agenda: CRUD operations on customer data using MONGO DB.
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab7_MongoDB/Screenshot8.jpg)
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab7_MongoDB/Screenshot9.jpg)
 ![](https://github.com/madhurisarda/ASE/blob/master/Lab7_MongoDB/Screenshot10.jpg)
+To run the MongoDB applicate use the command : npm start
